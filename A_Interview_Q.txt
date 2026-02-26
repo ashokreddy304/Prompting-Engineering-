@@ -21,4 +21,7 @@
 21. what is Chain of Hindsight(CoH) Prompting?
 22. what is Graph of thought prompting?
 23. what is Reliability Engineering?
-24. 
+24. what is ReAct Prompt?
+25. what is the difference between ReAct prompt and Normal Prompting?
+26. What is hallucinate and How control?
+27. what is guardrails and Types guardrails?
