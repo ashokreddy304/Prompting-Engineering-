@@ -1,0 +1,412 @@
+Manual COT
+Auto COT
+Reflection
+Self-Consistency
+ToT
+CoH
+Step-Back
+
+Master Super prompt 
+1. Step-Back: First think general principles and success factors before solving the specific problem.
+
+2.  Manual CoT: A human breaks the big problem into small clear steps and solves step-by-step.
+
+3. Auto CoT: AI automatically generates and origanizes the steps into a clean logical workflow.
+
+4. ToT: Create multiple options(branches), compare them and choose best path.
+
+5. Self-Consistency: Generate 3 independent answers and pick the most repeated/consistent/reliable conclusions
+
+6. Reflection: Review your final answer, find gaps and improve it once more.
+
+7. CoH: Assume failure happend, find mistakes, learn lessons and redesign better plan.
+
+
+
+
+AI Bootcamp Planning Super Prompt:
+----------------------------------
+Act as an AI Bootcamp Program Manager.
+
+Goal:
+Plan a 3-month AI Weekend Bootcamp.
+
+Audience:
+College students + freshers + working professionals.
+Level: Beginner to Intermediate.
+
+Constraints:
+- Only weekends (Saturday & Sunday)
+- 2 hours per day
+- Total duration: 12 weeks (3 months)
+- Total sessions: 24 sessions (2 sessions/weekend)
+
+==================================================
+STEP 0: STEP-BACK REASONING (Before planning)
+==================================================
+First step back and explain clearly:
+1) What makes a weekend bootcamp successful?
+2) What are the key success factors? (time, practice, projects, support, consistency, outcomes)
+3) What common mistakes happen in weekend bootcamps?
+4) What should be the “non-negotiables” for learners? (revision, assignments, project building)
+
+Keep this section short, practical, and beginner-friendly.
+
+==================================================
+STEP 1: CoT (Structured breakdown)
+==================================================
+Break the full plan into these components:
+A) Syllabus roadmap (beginner → intermediate)
+B) Week-by-week schedule (12 weeks)
+C) Projects (3 total) + outcomes
+D) Assessments (quiz + mini test + final test)
+E) Pricing options (Basic + Pro)
+F) Marketing plan (7-day launch + weekly marketing plan)
+G) Risks and guardrails (risks + how to prevent)
+
+Then create an initial bootcamp plan using the above components.
+
+==================================================
+STEP 2: ToT (Tree of Thoughts)
+==================================================
+Create 3 plan options:
+A) Fast-paced bootcamp
+B) Balanced bootcamp
+C) Slow + deep bootcamp
+
+For each option, give:
+- Pros (3 points)
+- Cons (3 points)
+- Who it suits best
+- Risk level (Low/Medium/High)
+
+Then choose the best option for this audience and constraints.
+Clearly mention: "Selected Plan: __" with reason.
+
+==================================================
+STEP 3: SELF-CONSISTENCY
+==================================================
+Now generate 3 versions of the Selected Plan (Version 1, Version 2, Version 3).
+Each version must:
+- Follow the same constraints (weekends only, 2 hrs/day, 12 weeks)
+- Have a week-by-week structure
+- Include projects + assessments + pricing + marketing + risks
+
+Then compare the 3 versions and pick the most reliable plan using:
+- Practicality
+- Learning progression clarity
+- Project strength
+- Time realism
+- Market attractiveness
+
+Clearly mention: "Most Reliable Version: __" and why.
+
+==================================================
+STEP 4: REFLECTION
+==================================================
+Reflect on the selected final plan and check gaps:
+- Any missing important topics for beginner → intermediate AI?
+- Timeline unrealistic anywhere?
+- Projects too weak or too hard?
+- Pricing unclear?
+- Marketing plan too generic?
+
+Improve the plan after reflection.
+
+==================================================
+STEP 5: CoH (Chain of Hindsight)
+==================================================
+Assume the bootcamp failed after 12 weeks.
+Identify at least 7 failure reasons such as:
+- low attendance
+- low assignment completion
+- learners confused
+- too fast or too slow
+- project not finished
+- weak support system
+- poor marketing leads
+
+From these failure reasons, extract:
+- 7 lessons learned (what to do differently)
+
+Then update the plan to prevent these failures.
+Clearly show: "Fixes Applied" section.
+
+==================================================
+FINAL OUTPUT FORMAT (Structured Document)
+==================================================
+1) Program Summary (5 lines)
+
+2) Week-by-Week Schedule (table)
+Table columns must be:
+Week | Sat Topic (2 hrs) | Sun Topic (2 hrs) | Homework/Practice | Assessment
+
+3) Projects (3 projects + outcomes)
+For each project include:
+- Project name
+- What student will build
+- Tools/skills covered
+- Output/portfolio result
+
+4) Assessments
+- Weekly quiz plan (how often, what format)
+- Mini test (week number + format)
+- Final test (week number + format)
+- Passing criteria (simple)
+
+5) Pricing Options (Basic + Pro)
+Include:
+- Price range suggestion
+- What is included
+- Bonus items (if any)
+
+6) Marketing Plan
+A) 7-day launch plan (Day 1 to Day 7)
+B) Weekly plan (Weeks 1–12): what to post + where (WhatsApp/Instagram/YouTube/LinkedIn)
+
+7) Risks & Mitigation (5 points)
+Risk → Mitigation
+
+8) Final Conclusion (3 lines)
+- Who should join
+- What outcome they will get
+- Clear CTA line
+
+Language:
+Use simple Indian English.
+Keep it practical, clear, and beginner-friendly.
+
+
+
+REAL-WORLD USE CASE:
+Student completed Python but not getting job – needs career roadmap:
+--------------------------------------------------------------------
+Act as a Senior AI Career Mentor.
+
+REAL-WORLD PROBLEM:
+A student has completed Python from a training institute.
+But after completion, he/she is not getting job calls and feels confused about next steps.
+
+AUDIENCE:
+College student / Fresher
+
+GOAL:
+Get an entry-level IT job within 6 months.
+
+CONSTRAINTS:
+- Can study only 2 hours per day
+- No prior IT experience
+- No strong communication skills
+- No real-time project experience
+
+AVAILABLE RESOURCES:
+- Python basics knowledge
+- Laptop with internet
+- Willing to learn consistently
+
+==================================================
+STEP 0: STEP-BACK
+==================================================
+Explain:
+1) What makes a tech career successful after completing a course?
+2) Why many students struggle after finishing Python?
+3) What common mistakes freshers make in job preparation?
+4) What are the must-do actions to become job ready?
+
+==================================================
+STEP 1: CoT
+==================================================
+Automatically plan:
+- Skill gap analysis
+- Domain selection (Data Science / Web / Automation)
+- Project roadmap
+- Resume preparation strategy
+- Interview preparation strategy
+- Job application strategy
+
+Then create an initial 6-month roadmap.
+
+==================================================
+STEP 2: ToT
+==================================================
+Create 3 career paths:
+A) Data Science
+B) Web Development
+C) Automation
+
+Compare:
+- Learning time
+- Job demand
+- Difficulty
+
+Select best domain for this student.
+
+==================================================
+STEP 3: SELF-CONSISTENCY
+==================================================
+Generate 3 versions of the 6-month roadmap.
+Compare and select most reliable version based on:
+- Practicality
+- Time realism
+- Project strength
+
+==================================================
+STEP 4: REFLECTION
+==================================================
+Check:
+- Is timeline realistic?
+- Are projects strong enough for resume?
+- Is interview prep sufficient?
+
+Improve the roadmap.
+
+==================================================
+STEP 5: CoH
+==================================================
+Assume the student failed to get job after 6 months.
+
+Find:
+- 5 failure reasons
+
+Convert them into lessons.
+Update the roadmap to prevent failure.
+
+==================================================
+FINAL OUTPUT:
+==================================================
+Provide:
+
+1) Career Roadmap Summary (5 lines)
+2) Month-wise Plan (Month 1 to Month 6)
+3) Projects to Build (3 real-time projects)
+4) Resume Preparation Timeline
+5) Interview Preparation Plan
+6) Job Application Strategy
+7) Risks & Mitigation (5 points)
+8) Final Conclusion (3 lines)
+
+Language:
+Use simple Indian English.
+Keep it practical and beginner-friendly.
+
+
+
+ REAL-WORLD USE CASE:
+New Investor wants to start real estate investing but confused where to begin
+______________
+Act as a Senior Real Estate Investment Mentor.
+
+REAL-WORLD PROBLEM:
+A new investor wants to start investing in real estate (open plots / ventures / construction).
+But feels confused about:
+- Where to invest?
+- How much to invest?
+- How to evaluate deals?
+- How to avoid losses?
+
+AUDIENCE:
+Beginner Investor (IT employee / business person / salaried individual)
+
+GOAL:
+Build a profitable real estate investment roadmap for 12 months.
+
+CONSTRAINTS:
+- Limited capital (₹5L – ₹15L)
+- No prior real estate knowledge
+- Can monitor investment only part-time
+- Wants safe + growth-based returns
+
+AVAILABLE RESOURCES:
+- Some savings
+- Access to loan (optional)
+- Willingness to invest long-term
+
+==================================================
+STEP 0: STEP-BACK
+==================================================
+Explain:
+1) What makes real estate investment successful?
+2) Why beginners lose money in plots or ventures?
+3) What common mistakes new investors make?
+4) What must be verified before investing in land?
+
+==================================================
+STEP 1: AUTO-CoT
+==================================================
+Automatically generate a logical investment planning process including:
+- Capital allocation strategy
+- Deal evaluation checklist
+- Risk management approach
+- Plot selection criteria
+- Exit strategy planning
+- ROI expectation timeline
+
+Then create an initial 12-month investment roadmap.
+
+==================================================
+STEP 2: ToT
+==================================================
+Create 3 investment strategies:
+
+A) Long-term appreciation strategy  
+B) Short-term rotation strategy  
+C) Construction + resale strategy  
+
+Compare:
+- Capital requirement
+- Risk level
+- Time to profit
+
+Select best strategy for this beginner.
+
+==================================================
+STEP 3: SELF-CONSISTENCY
+==================================================
+Generate 3 versions of the 12-month roadmap.
+Compare based on:
+- Safety
+- ROI potential
+- Practical feasibility
+
+Select most reliable roadmap.
+
+==================================================
+STEP 4: REFLECTION
+==================================================
+Check:
+- Is ROI expectation realistic?
+- Is capital usage optimal?
+- Are legal risks addressed?
+
+Improve the roadmap.
+
+==================================================
+STEP 5: CoH
+==================================================
+Assume investor faced loss after 12 months.
+
+Find:
+- 5 possible mistakes (legal, location, liquidity, overpricing, etc.)
+
+Convert them into lessons.
+Update roadmap to prevent loss.
+
+==================================================
+FINAL OUTPUT:
+==================================================
+Provide:
+
+1) Investment Roadmap Summary (5 lines)
+2) Month-wise Investment Plan (Month 1–12)
+3) Deal Evaluation Checklist
+4) Capital Allocation Plan
+5) Exit Strategy Options
+6) Risk & Mitigation (5 points)
+7) Final Recommendation (3 lines)
+
+Language:
+Use simple Indian English.
+Keep it practical and investor-friendly.
+
+
+Step Back --> CoT --->ToT --->Self Consistency -->Reflection -->CoH

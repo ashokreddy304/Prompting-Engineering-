@@ -1,0 +1,24 @@
+Rules that limit AI Behaviour.
+Like road barriers prevent accident, guardrails prevent AI from:
+     Giving harmful suggestions
+     Going outside topic
+     Producing unsafe content
+     Answering restricted domains
+
+Types of guardrails:
+--------------------
+The most common guardrails are:
+1. Domain guardrail:
+   AI answers only allowed topic.
+   Example: Placement only bot
+
+
+2. Content guardreail:
+   No harmful/illegal suggestions
+
+3. Tone Guardrail:
+  Professional tone only
+ 
+ 
+4. Format guardrail:
+Answer must be in bullet points/JSON/table

@@ -1,0 +1,217 @@
+Prompt Formula:
+---------------
+RTC CO
+
+Role + Task + Context  + Constraints + Output
+
+
+1. Role: Who should AI act like?
+--------------------------------
+What role should AI play?
+
+eg:
+Act as a Teacher
+Act as a HR
+Act as an interviewer
+Act as a manager
+Act as a mentor
+
+Role gives direction to the AI.
+Without role, AI gives general answer.
+
+2. Task - What should AI do?
+----------------------------
+  what work you want AI to do
+
+eg:
+Explain Python
+Write email
+Create resume
+Ask interview question
+
+Task gives job to AI.
+
+
+3. Context - For whom/background:
+--------------------------------
+Background information
+
+eg:
+ For school student
+ For fresher
+ For working professional
+ For business owner
+
+Context tells AI level and situation.
+
+
+4. Constraints- Rules and Limits:
+--------------------------------
+means restrictions or conditions
+
+eg:
+   use simple english
+   do not use technical words
+   Answer in 5 points
+   keep it short
+
+constraints control AI behaviour
+
+5. Output Format - How answer should look like:
+-----------------------------------------------
+How do you want the answer?
+
+eg:
+Bullet points
+Table
+steps
+short paragraph
+
+Format gives shape to the output.
+
+
+
+Set Role
+Set Task
+Set Context
+Set Constranints
+Set Output format
+
+eg1: Student Learning
+
+Act as a school teacher
+Explain python loops
+Audience: beginner student
+Use Simple Indian English
+Give one daily life example
+
+
+
+eg2: Interview Practice
+
+Act as an interview person
+ask me 5 Java interview questions
+Level: fresher
+wait for my answer after each question
+
+
+Act as Exam Expert
+provide me 3 MCQs on prompt engineering
+Level: fresher
+Ask questions one by one
+Wait for my answer for each question
+Please validate my answer
+provide correct answer with explanation with 3 bullet points
+
+
+4. Official Email:
+----------------
+
+Act as a professional assistant
+write email to manager
+context: requesting 2 days leave
+Tone: polite
+keep it short
+
+
+please provide email to my manager about 2 days leave
+
+
+5. Resume Building:
+--------------------
+Act as HR.
+Create a resume summary
+context: Python fresher
+Focus on skills and projects
+use professional language
+
+
+6. Coding Help:
+-------------
+Act as programming mentor
+Explain if-else in python
+Audience: beginner
+Explain step by step
+
+
+7. Business Marketing:
+----------------------
+Act as Marketing Expert
+Write instagram caption
+context: small mobile shop
+Tone: friendly
+Add call to action
+
+Just remember 5 buzz words:
+ Role      Task     Context    Constraints   Output
+ 
+ Role gives direction
+ Task gives work
+ Context gives clarity
+ Constraints give control
+ Output gives shape
+ 
+ 
+
+8. Office Task planning:
+-----------------------
+
+Act as project manager
+create daily task list
+context: Software developer
+Format: bullet points
+
+
+9. Study Time table:
+---------------------
+Act as study mentor
+create study time table
+context: college student
+constraints: 2 hours per day
+
+Act as Company Owner
+Create action plan to start an AI based software company starts from scratch
+context: Zero technical knowledge
+First month he can spend only 5 mins per day, add 5 more minutes for every next month
+Provide action plan week by week.
+For every week wait for my confirmation
+
+Act as Experienced AI Trainer
+Provide 30-days action plan to learn Generative AI from basic to expert level
+day by day. After every day wait for my confirmation
+context: Beginner
+constraints: per day time availability is just 30 mins
+Output: table format
+
+10. Explanation Control:
+------------------------
+Act as teacher
+Explain SQL Joins
+Audience: non-technical people
+Do not use technical terms
+
+Act as Experienced Lover Boy:
+Explain top 3 ways to impress a girl
+context: fresher
+constrints: without spending much time and money
+output: bullet format
+
+Notes Generator:
+----------------
+Act as exam coach
+Summarize prompt engineering
+Audience: beginner
+output: 5 bullet points
+
+
+📝 Prompt Engineering – 5 Key Points
+Prompt engineering means giving clear instructions to AI to get correct and useful output
+A good prompt explains what to do, how to do, and expected result
+Clear prompts reduce wrong answers and confusion from AI
+Changing words in a prompt can change the output completely
+Prompt engineering helps in writing content, code, emails, answers, and ideas faster
+
+
+Q. How do you write good prompt?
+We use Role, Task, Context, Constraints and Output format
+Give one example

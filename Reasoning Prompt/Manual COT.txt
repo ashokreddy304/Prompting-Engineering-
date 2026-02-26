@@ -1,0 +1,17 @@
+Use Manual COT when:
+-------------------
+1. You want full control over reasoning style
+2. You want AI to follow a specific format or structure
+3. The solution must follow a clear step-by-step pattern
+4. The answer needs to match a particular logic flow.
+5. Accuracy is very important and you want to reduce the mistakes.
+
+
+Use Auto COT when:
+-------------------
+1. The problem is complex and multi step
+2. You do not want to manually create reasoning steps
+3. You want AI to generate reasoning steps automatically
+4. You want broader reasoning emploration
+
+Note: In the auto COT we have to mention "generate  reasoning steps on your own" in the prompt.

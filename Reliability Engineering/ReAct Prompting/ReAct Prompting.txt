@@ -1,0 +1,64 @@
+ReAct = Reason + Act
+=====================
+
+ReAct prompting means:
+---------------------
+You ask the AI to think step by step (Reason) and then take actions (Act) like searching, calculating, 
+checking rules, calling tools, etc., before giving the final answer.
+
+Why ReAct Prompt is Important?
+=============================
+Normal prompts:
+--------------
+    1.AI may hallucinate
+    2.AI may skip steps
+    3.AI may give confident but wrong answers
+
+ReAct prompt:
+-----------
+    1.Forces AI to break problem into steps
+    2.Helps AI use tools properly (search, calculator, code, DB, API)
+    3.Reduces random guessing
+
+Useful for:
+---------
+    1.Data analysis
+    2.SQL problems
+    3.Debugging
+    4.Multi-step business logic
+    5.MLOps workflows
+    6.Agentic AI (LangChain, LangGraph, CrewAI, etc.)
+    7.If you are working with AI agents, ReAct is almost mandatory.
+
+
+Basic Structure of ReAct Prompt:
+=============================== 
+Question: <User Problem>
+
+Thought: Let me think step by step.
+Action: Do some operation (search, calculate, query DB, call API)
+Observation: Result of that action
+
+Thought: Based on observation, next step
+Action: Next operation
+Observation: Result
+
+Final Answer: The final output
+
+Common Mistakes:
+==============
+1: Blindly trusting ReAct output
+--------------------------------
+ReAct shows steps, but steps can also be wrong. Don’t assume correctness just because reasoning is shown.
+
+2.Using ReAct for everything
+---------------------------
+This increases:
+    1.Token cost
+    2.Latency
+    3.Complexity
+
+Use ReAct only when:
+    1.Problem is multi-step
+    2.Tool usage is needed
+    3.Decision-making is involved

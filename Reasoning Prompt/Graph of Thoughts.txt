@@ -1,0 +1,250 @@
+Graph of Thoughts (System Thinking/Network Thinking):
+----------------------------------------------------
+Imagine you are planning a family wedding.
+
+We cannot think only about food.
+We cannot think only about hall.
+We cannot think only about guests.
+
+Everything is connected.
+
+If guests increase -> food increase
+If hall is small -> guests reduce
+If budget reduces -> decoration changes
+If date changes -> guests availability changes
+
+This is not single line thinking.
+This is not even branch/options thinking.
+
+This is network thinking/system thinking.
+
+Everything connects to everything.
+This is graph of thoughts(GoT).
+
+How GoT works(System thinking model):
+-------------------------------------
+1. Identify main goal
+2. Identify all major components(nodes)
+3. For each component
+   list factors effecting it.
+4. Draw connections between components
+5. Analyze the impact of change in one component
+6. Make final system-level decision
+
+Eg1: Course launching strategy:
+-------------------------------
+Desing complete course launching strategy including:
+   Marketing
+   Pricing
+   Timing
+   Risk
+   etc
+
+1. Goal
+2. Identify Main components
+3. Show connections(system view):
+  If price is high --> fewer students
+  If marketing is strong -> more students
+  If timing is bad -> attendance drops
+  If attendance drops --> reputation drops
+  If repuration drops -->marketing cost increases
+  
+  
+   
+prompt:
+-------
+Act as a business strategist.
+
+Goal:
+Launch Python batch successfully.
+
+Step 1: Identify all major components:
+- Marketing
+- Pricing
+- Timing
+- Risk
+- Competition
+- Student type
+
+Step 2: Explain how each component affects the others.
+
+Step 3: If price is increased by 20%, analyze impact on:
+- student count
+- marketing need
+- risk level
+- revenue
+
+Step 4: Provide a balanced strategy considering all connections.
+
+Output format:
+1) System explanation
+2) Risk analysis
+3) Final strategy summary
+
+eg2: Starting Your Own Software Training Institute (Full System)
+
+
+Activity:
+Design complete institute launch strategy including:
+* Faculty
+* Marketing
+* Fees
+* Students
+* Reputation
+* Risk
+* Competition
+This is also a perfect GoT (Graph of Thoughts) example.
+______________
+Step 1: Identify Main Goal
+Goal:
+Start your own software training institute successfully with
+•	good admissions
+•	strong teaching quality
+•	positive reputation
+•	consistent revenue
+______________
+Step 2: Identify Main Components (Nodes)
+1.	Faculty
+2.	Marketing
+3.	Fees
+4.	Students
+5.	Reputation
+6.	Risk
+7.	Competition
+All are connected.
+______________
+Step 3: Show Connections (System View)
+If faculty quality is good → students understand better
+If students understand better → reviews improve
+If reviews improve → reputation increases
+If reputation increases → marketing becomes easier
+If marketing becomes easier → student count increases
+If student count increases → revenue increases
+But…
+If fees are too high → fewer students join
+If fewer students join → batch strength reduces
+If batch strength reduces → revenue risk increases
+If revenue risk increases → institute stability decreases
+Also…
+If competition is strong → marketing effort must increase
+If marketing effort increases → cost increases
+If cost increases → profit decreases
+See the network?
+Faculty → Students → Reputation → Marketing → Admissions → Revenue
+Fees → Admissions → Revenue → Risk
+Competition → Marketing Cost → Profit → Risk
+All nodes are connected.
+That is system thinking.
+
+
+
+
+GoT Prompt – Starting Your Own Software Training Institute:
+------------------------------------------------------------
+Act as a business strategist.
+Goal:
+Start your own software training institute successfully with:
+* good admissions
+* quality teaching
+* strong reputation
+* stable revenue
+______________
+Step 1: Identify all major components:
+* Faculty
+* Marketing
+* Fees
+* Students
+* Reputation
+* Risk
+* Competition
+______________
+Step 2: Explain how each component affects the others.
+For example:
+* If faculty quality improves → student satisfaction increases
+* If student satisfaction increases → reputation improves
+* If reputation improves → marketing becomes easier
+* If marketing becomes easier → admissions increase
+* If admissions increase → revenue increases
+* If fees are high → admissions may drop
+* If competition is strong → marketing effort must increase
+Show the full system connection between all components.
+______________
+Step 3: Analyze the impact if:
+To hire experienced faculty, salary cost increases by 25%.
+Check impact on:
+* fees
+* student admissions
+* teaching quality
+* reputation
+* marketing need
+* risk level
+* overall revenue
+______________
+Step 4: Identify feedback loops
+Explain:
+* One positive growth loop
+Example:
+Good faculty → better results → good reviews → strong reputation → more admissions → higher revenue
+* One negative risk loop
+Example:
+High salary → fees increase → fewer admissions → revenue drop → financial risk
+______________
+Step 5: Identify the best leverage point
+From all components, identify:
+Which one change can improve maximum system performance?
+Example:
+Improving faculty quality may improve students, reputation, and marketing together.
+______________
+Step 6: Provide a balanced institute strategy considering all connections.
+Explain how to balance:
+* quality vs cost
+* admissions vs reputation
+* marketing vs referrals
+* risk vs growth
+______________
+Output Format:
+1.	System Explanation
+2.	Risk Analysis
+3.	Final Strategy Summary
+
+
+
+CoT vs ToT  vs GoT:
+-------------------
+
+CoT(Chain of Thoughts)
+----------------------
+Linear thinking
+step 1 -> step 2 -> step3 -> answer
+Used for :
+  Math problems
+  Logic solving
+  Simple reasoning
+
+ToT(Tree of Thoughts):
+----------------------
+Branch Thinking/Options thinking
+Option A
+Option B
+Option C
+Compare all branches(options) and choose the strong branch.
+
+Used for:
+    Decision Making
+    Career Planning
+    Business comparison
+
+
+GoT(Graph of Thoughts):
+-----------------------
+System Thinking/Network Thinking
+
+Many nodes are connected.
+Each decision affects others.
+
+Used for:
+  System design
+  Business strategy
+  Large planning
+  Risk modeling
+  Complex scenarios

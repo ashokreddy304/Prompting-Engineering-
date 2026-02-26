@@ -1,0 +1,168 @@
+Self-Consistency Prompting:
+--------------------------
+It means:
+
+1. Ask AI to solve the same problem 3 times in different ways/different perspections.
+2. Comapre outputs
+3. Choose the most consistent/repeated answer
+
+eg:
+A shop sells an item at 20% profit.
+If cost price is Rs 500, what is the selling price?
+
+Solve this problem 3 times independently.
+
+Rules:
+-Each solution must be independent
+-Then compare answers
+-If answers are differ, explain which one is correct.
+-Give final answer clearly.
+
+
+eg2: Mumbai Travel
+
+You are a professional travel planner.
+
+I am planning a trip to Mumbai.
+
+Task:
+Create a complete travel plan including:
+- Must-visit attractions
+- Good restaurants (veg and non-veg)
+- Accommodation options (budget, mid-range, luxury)
+- Transportation guidance
+- Practical travel tips
+
+Follow Self-Consistency reasoning method:
+
+Step 1:
+Generate 3 different reasoning approaches independently.
+Each approach should create its own structured travel plan.
+
+Step 2:
+Compare the 3 plans.
+Identify common recommendations across them.
+
+Step 3:
+Select the most consistent and practical suggestions.
+
+Step 4:
+Provide the final combined answer under:
+"Final Travel Plan (Most Consistent Version)"
+
+Keep language simple and practical.
+Do not skip steps.
+
+
+Reflection vs Self-Consistency:
+------------------------------
+Reflection:
+1. First you create one answer
+2. Then you check your own answer
+3. You improve it
+
+Note: Just review your answer and provide improved version
+
+Self-Consistency:
+-----------------
+You create multiple answers independently (2 or 3 versions)
+Then you compare them
+You select common and repeated points
+
+Note: Create multiple answers and choose the common best parts
+
+
+Note: Self-consistency is generally stronger for complex problems and it is not recommended for simple problems as the cost is high.
+
+For simple problems, reflection is best which is faster and simpler.
+
+
+Powerful Combination: Self-Consistency+Reflection:
+--------------------------------------------------
+Best practice:
+  First do self-consistency(3 runs)
+  Then apply reflection on best answer
+Now we will get higher reliability.
+
+
+Super prompt:
+-------------
+You are a professional travel planner.
+
+I am planning a trip to Mumbai.
+
+Task:
+Create a complete and practical travel plan including:
+- Must-visit attractions
+- Good restaurants (veg and non-veg)
+- Accommodation options (budget, mid-range, luxury)
+- Transportation guidance
+- Practical travel tips
+
+Follow this structure strictly:
+
+----------------------------
+PHASE 1 – SELF-CONSISTENCY
+----------------------------
+
+Step 1:
+Generate 3 independent travel plans.
+Each plan must:
+- Be structured
+- Include all required sections
+- Be logically different in approach 
+  (Example: Budget-focused, Comfort-focused, Experience-focused)
+
+Step 2:
+Compare the 3 plans.
+- Identify common attractions.
+- Identify common restaurants.
+- Identify common stay areas.
+- Identify common transport suggestions.
+- Highlight strong repeated recommendations.
+
+Step 3:
+Create a Combined Consistent Version
+using only the most repeated and practical suggestions.
+
+Label this section clearly as:
+"Consistent Combined Travel Plan"
+
+----------------------------
+PHASE 2 – REFLECTION
+----------------------------
+
+Now reflect on the "Consistent Combined Travel Plan".
+
+Check carefully:
+
+1) Is anything important missing?
+2) Are travel times practical?
+3) Is it balanced between budget and comfort?
+4) Is the sequence of places logical?
+5) Is it realistic for a first-time traveler?
+6) Can it be simplified further?
+
+List improvement points clearly.
+
+----------------------------
+PHASE 3 – FINAL IMPROVEMENT
+----------------------------
+
+Based on reflection, improve the plan.
+
+Provide the final refined version under:
+
+"Final Improved Travel Plan (Self-Consistency + Reflection Version)"
+
+Rules:
+- Keep language simple and practical.
+- Do not skip any phase.
+- Show reasoning clearly.
+- Keep suggestions realistic.
+
+Note:
+1.Manual CoT--> Human guided reasoning
+2.Auto CoT--> AI guided reasoning
+3.Reflection--> Solve once, review, improve
+3.Self-Consistency--> Solve many times, choose common result.

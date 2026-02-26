@@ -1,0 +1,190 @@
+Reasoning Prompt:
+----------------
+A reasoning prompt is an instruction where we tell AI:
+How to think before answering.
+
+
+Dont jump to the answer directly. First understand, think and then provide answer.
+
+
+Advantages:
+----------
+1. Reduce Mistakes
+2. Improve clarity
+3. Make better decisions
+etc
+
+Types of Reasoning Prompts:
+---------------------------
+1. Manual COT/COT
+2. Auto COT
+3. Reflection
+4. Self-consistency
+5. TOT
+6. COH
+7. GOT
+etc
+
+1. Manual COT/COT:
+-------------------
+COT: Chain of Thought
+Step-by-step thinking.
+We are manually providing steps, so that AI model forced to follow those steps.
+
+
+You personally write the thinking steps in the prompt.
+You tell to the AI:
+
+step 1: understand
+step 2: List data
+step 3: calculate
+step 4: compare
+step 5: decide
+step 6: final answer
+
+eg1:
+
+Which is bigger: 7/8 or 3/4?
+
+Compare 7/8 and 3/4 step by step
+Convert both to the same denominator
+Compare numerators
+Then decide and give final answer.
+
+
+eg2:
+10% discount on Rs 500. Find final price?
+Step 1: Calculate 10% of 500
+Step2: Subtract from 500
+step 3: give final price
+
+
+eg3:
+If today is Saturday, what day after 10 days?
+step 1: use 7-day cycle logic
+step 2: Calculate remainder when 10 divided by 7
+step 3: Move that many days from saturday
+step 4: Then give final answer.
+
+
+
+eg4:
+We want to run a Python course. Course fee can be ₹5,000 or ₹7,000. At ₹5,000 we may get 40 students. At ₹7,000 we may get 30 students. Which price is better?
+ 
+ You are a business analyst.
+ Help me choose best pricing for my Python course. 
+Step 1: Restate the problem in simple words. 
+Step 2: Calculate total revenue for both options. 
+Step 3: Compare revenues and also mention risk factors. 
+Step 4: Suggest best option with 2 reasons. 
+Step 5: Give final answer in a small table.
+
+
+
+
+
+eg:6
+You are a logical love advisor.
+A boy is planning to propose on Valentine’s Day.
+But he is confused.
+Think step by step before giving final answer.
+Step 1: Analyze girl’s past behavior.
+Step 2: Check if she replies fast or slow on WhatsApp.
+Step 3: Evaluate if she sends reels daily.
+Step 4: Assess financial condition (rose price is high on Feb 14).
+Step 5: Consider emotional risk.
+Step 6: Compare proposing on Feb 14 vs Feb 15 (discount day).
+Step 7: Give final recommendation with reasoning.
+Output format:
+•	Step-by-step reasoning
+•	Final decision
+•	One funny warning line
+
+
+
+
+
+
+You sell a course for ₹6,000. 
+You spend ₹1,000 per student for marketing + support. 
+You get 50 students. Find total profit. 
+
+Solve this profit problem step by step. 
+Step 1: Identify revenue per student and total revenue. 
+Step 2: Identify cost per student and total cost. 
+Step 3: Profit = total revenue - total cost. 
+Step 4: Provide final profit value.
+
+
+
+
+You are planning a new weekend batch. 
+You have 2 options:
+ Option A: Saturday + Sunday, 7 AM to 9 AM 
+Option B: Saturday + Sunday, 7 PM to 9 PM 
+Most students are working people and college students. 
+Goal is maximum attendance. 
+
+Act as a training institute planner. 
+Step 1: List who the target students are. 
+Step 2: List pros and cons of morning batch. 
+Step 3: List pros and cons of evening batch. 
+Step 4: Consider Indian daily routine factors (travel, family time, energy). 
+Step 5: Give best option and justify with 3 reasons. 
+Step 6: Suggest one backup plan if attendance drops.
+
+
+eg:
+
+You are an experienced business consultant.
+
+I want to open a second branch of my software training institute.
+
+Think step by step and reason carefully before giving the final answer.
+
+Step 1: Calculate financial safety buffer.
+Step 2: Analyze current branch stability.
+Step 3: Estimate expansion cost and risk.
+Step 4: Evaluate worst-case scenario.
+Step 5: List 5 major risks.
+Step 6: Suggest mitigation strategies.
+Step 7: Give Go / No-Go decision with reasoning.
+
+Data:
+Current monthly profit: ₹6,00,000
+Personal expenses: ₹2,00,000
+Savings: ₹40,00,000
+Expansion cost: ₹28,00,000
+Team strength: 20 employees
+Dependents: 3
+
+Give structured output:
+Financial Analysis
+Risk Analysis
+Decision
+Final Recommendation
+
+
+eg:
+
+Act as a rational career advisor.
+
+A software employee earning ₹8 LPA wants to quit job and start AI freelancing.
+
+Think step by step before giving final advice.
+
+Step 1: Calculate monthly survival cost.
+Step 2: Evaluate skill readiness level.
+Step 3: Analyze income uncertainty.
+Step 4: Evaluate 6-month worst-case scenario.
+Step 5: Identify 5 risks.
+Step 6: Suggest safe transition strategy.
+Step 7: Final decision: Immediate quit / Partial transition / Stay in job.
+
+Data:
+Monthly expense: ₹50,000
+Savings: ₹5,00,000
+AI skill level: Beginner
+Family dependents: 2
+
+Provide detailed reasoning.

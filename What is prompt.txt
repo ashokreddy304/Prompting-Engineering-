@@ -1,0 +1,146 @@
+What is prompt?
+It is an instruction given to AI.
+clear prompt gives clear output.
+
+Write a birthday message for my friend.
+     What to do ---> write message
+     For whom ---> my friend
+     For what -->birthday
+     
+AI understands
+AI writes
+
+
+Bad vs Good Prompts:
+---------------------
+
+What is a bad prompt?
+  unclear
+  too open
+  missing details
+  AI must guess
+
+eg:
+Tell about job?
+   AI provies very generic answer.
+
+What is a good prompt?
+     clear
+     specific
+     tells audience
+     tells style
+
+eg:
+Explain about IT jobs for freshers in simple english.
+   Topic = IT Jobs
+   Audience = Freshers
+   Language = Simple english
+
+Bad prompt creates confusion
+Good prompt creates direction
+
+
+If prompt is unclear
+   AI gives general answer
+else
+  AI gives specific answer.
+
+
+eg-1:
+Explain python?
+   which level
+   which part
+   short or long
+   example needed or not
+   
+
+Explain python for a 10th class student.
+Use very simple words.
+Give one daily life example.
+    Audience is clear
+    language is clear
+    output style is clear
+    example is requested
+    
+  
+
+
+eg2:
+Write an email?
+   to whom?
+   purpose?
+   tone?
+   
+
+
+Write a professional email to my manager.
+Topic: Request leave for 2 days.
+Reason: fever
+keep it polite and short.
+
+
+eg: Interview preperation
+
+Give interview questions
+     which subject?
+     which level?
+     how many?
+ 
+ 
+Ask me 5 prompt engineering interview questions for fresher.
+Wait for my answer after each question.
+
+How to write good prompt?
+  A good prompt should be specific and clear.
+  It tells what I want and for whom.
+  
+  
+Note:
+Bad prompt gives general answer.
+Good prompt gives useful answer.
+
+
+prompt clarity rules:
+--------------------
+Rule-1: Specific vs Vague
+Vague means:
+  not clear
+  too general
+  missing details
+eg: explain java
+
+Specific prompt:
+   clear
+   focused
+   exact need mentioned
+ 
+Explain java basics for fresheres in simple indian english with one example.
+     Topic  java
+     Audience  Freshers
+     Language = simple english
+     style with example
+
+
+Rule-2: Complete vs Incomplete:
+------------------------------
+incomplete means
+        half information
+	missing information
+	missing goal
+eg: write resume
+
+
+complete prompt means:
+   All needed information is given
+   
+write resume for python fresher with no experience.
+Focus on skills and projects.
+use simple professional language.
+
+
+If prompt is vague or incomplete(bad):
+   AI guesses
+   output becomes weak
+else
+   AI understands clearly
+   output becomes strong    

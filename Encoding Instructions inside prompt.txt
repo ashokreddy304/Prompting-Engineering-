@@ -1,0 +1,141 @@
+Conclusion-1: AI follows written instructions, not your intention.
+
+AI cannot read your mind.
+AI follows what you write.
+Missing instruction = AI guesses
+
+eg:
+Act as beginner-friendly teacher
+Explain python loops 
+in simple english.
+
+
+Conclusion-2: Instruction order decides output quality
+
+Early instructions set direction.
+Role + Task should come first.
+Conflicting instructions confuse AI.
+
+eg:
+Act as Interview Coach.
+Explain SQL joins
+output in 5 bullet points only.
+
+
+Conclusion-3: Missing details create wrong ouput.
+
+Missing audience = generic answer.
+Missing format = unwanted paragraph
+Missing control = too many outputs 
+
+eg:
+Act as software trainer
+Explain java for 10th class student.
+Give exactly 3 bullet points. 
+Do not add extra text.
+
+
+
+Act as software trainer
+Explain java 
+Give exactly 3 bullet points. 
+Do not add extra text.
+
+
+Why small words change big output:
+----------------------------------
+
+Bring vegetables
+
+Bring only onions
+
+
+Bring only onions, do not bring anything else.
+
+
+Bring exactly 1 kg onions.
+
+
+Conclusion-1: Small control words change big output
+
+"only" restricts output.
+"exactly" fixes count.
+"do not" stops extra content.
+
+eg:
+Explain AI.
+Give only bullet points.
+
+
+Conclusion-2: Precision prompting gives control
+
+Clear rules reduce guessing.
+Output becomes consistent.
+Less confusion for AI.
+
+eg:
+Act as AI Trainer.
+Explain prompt engineering for beginners.
+Give exactly 5 points.
+Do not add explanation.
+
+
+Conclusion-3: Casual prompts create random answers
+
+"Explain this" is unclear
+AI takes freedom and varies output
+
+precision = engineering mindset
+casual = just chating
+
+eg:
+Act as software trainer
+Explain SQL for beginners.
+Use simple english
+output must be a table.
+
+
+Ambiguity Problems - Why LLM guesses:
+-------------------------------------
+
+Conclusion-1: Ambiguity means unclear instruction
+
+Multiple meansings possible
+Missing details create confusion.
+AI must reply, so it guesses
+
+eg:
+explain cloud. (Ambiguous)
+
+
+
+Conclusion-2: Clear prompts remove randomness
+
+Add audience
+Add prupose
+Add format + constraints
+
+eg:
+Act as cloud expert:
+Explain cloud computing for non-technical students.
+Use simple english.
+Give 1 daily life example.
+
+
+Act as my girl friend.
+please provide some jokes as I am feeling bore.
+use simple english
+short jokes only
+
+
+Conclusion-3: Under specified prompts cause mistakes.
+
+Missing level, format, goal
+AI chooses its own assumptions
+output may not match your requirement.
+
+eg:
+Act as experienced technical person
+create a resume for python fresher.
+Use 5 bullet points 
+Add 2 projects

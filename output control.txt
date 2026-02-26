@@ -1,0 +1,144 @@
+"Only output this"   control
+  ----------------------------
+By default AI talks extra.
+We should stop it. For this we required to use "Only output this"
+
+
+
+It telling to AI:
+  give only required format
+  do not add explanation
+  do not add greeting
+  do not summary
+  
+ useful controls:
+ 
+ Reply only with output
+ do not add explanation
+ no greetings
+ no summary
+
+eg:
+Explain benefits of learning AI in 5 bullet points
+
+
+
+Explain benefits of learning AI.
+output format : 5 bullet points only
+Do not add extra text
+
+
+
+Explain benefits of learning AI
+output format: table
+columns must be exactly:
+| Benefit | Explanation |
+Do not add extra text
+  
+  
+  
+  TOON
+  
+ Convert benefits of learning AI into JSON. 
+  Reply only in valid JSON.
+  Do not add any extra text.
+  
+  
+Give interview preparation steps in bullet points only.
+Do not add any extra text.
+  
+
+Give interview preparation steps in table with columns: | step | action |
+Do not add any extra text.
+
+
+Convert interview preparation steps into JSON.
+Reply only in JSON.
+Do not add any extra text.
+
+
+Notes:
+"Only output" control removes extra AI talk.
+
+Q. Why only output control is important?
+Because tools and automation need clean output without extra text.
+Extra explanations break integrations.
+
+
+Notes Generator Prompt:
+-----------------------
+  Reusable prompt
+  Real world skill
+  prompt template 
+  
+
+Step1: Define Role
+
+Act as an experienced  teacher
+
+step2: Define task
+
+Generate student notes for the given topic:{TOPIC}
+
+STEP3: Defines structure(Fixed Headings)
+
+1. Definition
+2. Key points
+3. Simple example
+4. Interview Tip
+
+step4: Define format rules:
+Bullet points only
+short and clear lines
+
+step5: output control lines
+Do not add introduction
+Do not add conclusion
+Do not add extra explanation
+
+
+
+Act as an experienced  teacher
+Generate student notes for the given topic: {TOPIC}
+Follow this fixed structure strictly:
+
+1. Definition
+2. Key points
+3. Simple example
+4. Interview Tip
+
+Rules:
+Use simple indian english
+Do not add introduction
+Do not add conclusion
+Do not add extra explanation
+
+output format:
+use Bullet points only
+keep each point short
+
+Act as an experienced  teacher
+Generate student notes for the given topic: {TOPIC}
+context: This notes required for non-technical students
+Follow this fixed structure strictly:
+
+1. Definition
+2. Key points
+3. Simple example
+4. Interview Tip
+
+Rules:
+Use simple indian english
+Do not add introduction
+Do not add conclusion
+Do not add extra explanation
+
+output format:
+use Bullet points only
+keep each point short
+
+
+
+Q. What is reusable prompt?
+A reusable prompt is a fixed instruction template that gives consistent output
+for different inputs.

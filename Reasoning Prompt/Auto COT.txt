@@ -1,0 +1,45 @@
+Auto COT:
+---------
+In manual COT, we are providing reasoning steps manually.
+Sometimes if problem is complex and we may not aware reasoning steps or we
+may not interested to provide reasoning steps every time, then we can ask AI model to generate reasoning steps automatically. This is called Auto COT.
+
+
+Manual COT--->We are providing reasoning steps manually
+Auto COT--->AI model itself responisble to  provide reasoning steps automatically.
+
+eg  for auto COT:
+-----------------
+AI Career strategy:
+-------------------
+
+You are a strategic AI career mentor.
+
+A student has completed foundation course in Generative AI and Prompt Engineering.
+
+Analyze the situation deeply and reason step-by-step before answering.
+
+Determine:
+- What skill gap exists
+- What is the next logical learning path
+- What risks are involved
+- What 6-month roadmap should be followed
+- What earning potential exists
+
+Think carefully and give structured final answer.
+
+
+
+eg2:
+You are a growth strategist.
+A training institute earns ₹6 lakhs per month.
+The owner wants to scale to ₹25 lakhs per month within 2 years.
+Analyze deeply and reason step by step.
+Identify:
+- Bottlenecks
+- Revenue levers
+- Team structure changes
+- Automation opportunities
+- Marketing expansion strategy
+- Risk factors
+Give comprehensive strategy with logical reasoning.

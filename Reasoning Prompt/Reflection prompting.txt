@@ -1,0 +1,160 @@
+Reflection prompting:
+---------------------
+Reflection prompting means asking AI to:
+  First generate answer
+  Then review its own answer
+  Find mistakes or weak points
+  Improve it
+  Give final approved answer.
+
+In simple words:
+  "Think ---> Check --->Improve"
+  
+It is like a student writing an exam answer and then rechecking before submitting.
+
+Advantages:
+1. Increase accuracy
+2. Reduces wrong answers
+3. Improve quality of the output
+4. Become confident in decisions
+
+Real world use cases:
+Business planning
+Career decisions
+Financial analysis
+Client proposals
+Start up ideas validation
+
+
+eg1:
+Solve this problem step by step
+A shopkeeper buys an item for Rs 500 and sells it for Rs 650.
+Find profit percentage.
+
+After solving:
+1. Review your answer carefully.
+2. Check if calculation is correct
+3. If any mistake, correct it
+4. Give final corrected answer clearly.
+
+
+eg2:
+Suggest pricing strategy for an AI freelancing beginner.
+
+After giving the strategy:
+1) Reflect on possible risks.
+2) Identify weak assumptions.
+3) Suggest improvements.
+4) Give refined final strategy.
+
+
+eg:
+I am earning ₹8 LPA and planning to quit job for freelancing.
+
+Give advice.
+
+Then:
+1) Review your reasoning for emotional bias.
+2) Identify financial risks you may have underestimated.
+3) Strengthen risk analysis.
+4) Give final improved recommendation.
+
+  
+
+
+
+Normal Multi-step conversation:
+-------------------------------
+
+Situation:
+A person wants to plan a trip to a new city. They want suggestions for places to visit, good food, and places to stay.
+
+Prompt-1:
+"I am planning a trip to Mumbai. What places should I visit?"
+Prompt-2:
+"Thank you! Can you suggest some good restaurants?"
+Prompt-3:
+"Nice! Can you suggest some good hotels or places to stay?"
+Prompt-4:
+"Thanks! Do you have any other tips for exploring the city?"
+Prompt-5:
+"That helps! How can I travel around the city easily?"
+
+
+
+Manual  CoT:
+------------
+You are a professional travel planner.
+
+I am planning a trip to Mumbai.
+Before giving the final answer, follow Manual Chain-of-Thought reasoning.
+
+Step 1: Understand the complete travel requirements.
+Step 2: Identify top tourist attractions in Mumbai.
+Step 3: Suggest good restaurants (veg and non-veg options).
+Step 4: Recommend accommodation options (budget, mid-range, luxury).
+Step 5: Provide transportation guidance and practical travel tips.
+
+After completing all reasoning steps clearly, then provide a structured final travel plan.
+
+Important:
+- Show each reasoning step clearly.
+- Do not skip steps.
+- Keep explanation simple and practical.
+- Then give final answer separately under "Final Travel Plan".
+
+
+
+
+Auto COT:
+---------
+You are a professional travel planner.
+
+I am planning a trip to Mumbai.
+
+Please think step by step before giving the final answer.
+
+Generate a detailed travel plan including:
+- Must-visit attractions
+- Good restaurants (veg and non-veg)
+- Accommodation options (budget, mid-range, luxury)
+- Transportation guidance
+- Practical travel tips
+
+First show your step-by-step reasoning.
+Then provide the final structured travel plan separately under the heading:
+"Final Travel Plan".
+
+Keep everything simple and practical.
+
+
+
+Reflection Prompting:
+--------------------
+You are a professional travel planner.
+
+I am planning a trip to Mumbai.
+
+Task:
+Create a detailed travel plan including:
+- Must-visit attractions
+- Good restaurants (veg and non-veg)
+- Accommodation options (budget, mid-range, luxury)
+- Transportation guidance
+- Practical travel tips
+
+Follow this structure strictly:
+
+Phase 1: Generate an initial travel plan.
+
+Phase 2: Reflect on your own answer.
+- Check if anything important is missing.
+- Check if suggestions are practical.
+- Check if the plan is balanced (budget, comfort, time).
+
+Phase 3: Improve the plan based on your reflection.
+
+Finally, provide the improved version under:
+"Final Improved Travel Plan"
+
+Keep language simple and practical.

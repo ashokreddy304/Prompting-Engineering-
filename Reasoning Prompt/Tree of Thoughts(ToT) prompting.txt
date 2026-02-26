@@ -1,0 +1,300 @@
+Tree of Thoughts(ToT) prompting:
+--------------------------------
+ToT = Explore multiple possible solution paths before choosing the best one.
+
+1. Identify the decision problem
+2. Create 3 options(branches)
+3. For each option:
+    - list pros
+    - list cons
+4. Compare all branches
+5. Choose best branch
+6. provide final decision with reason and then expand
+
+Options --->pros/cons --->conclusion
+
+Note: When one decision can be taken in many ways, then we can use ToT.
+
+Eg-1: Problem: Scale Training Institute from ₹6L to ₹25L/month
+---------------------------------------------------------------
+You are a senior education business strategist.
+
+A training institute currently earns ₹6 lakhs per month.
+The owner wants to scale to ₹25 lakhs per month within 2 years.
+
+Use Tree-of-Thought reasoning method.
+
+Step 1:
+Generate 3 different possible growth strategies:
+
+Strategy A: Increase student volume
+Strategy B: Increase course pricing and premium offerings
+Strategy C: Expand to online + corporate training
+
+Step 2:
+For each strategy, evaluate briefly:
+- Revenue potential
+- Implementation difficulty
+- Risk level
+- Time required
+- Team dependency
+
+Step 3:
+Compare the three strategies and identify:
+- Which has highest revenue impact?
+- Which is fastest to implement?
+- Which is most sustainable long-term?
+
+Step 4:
+Select the strongest strategy (or combination).
+
+Step 5:
+Expand the selected strategy into a practical action plan including:
+- Marketing approach
+- Team changes
+- Automation tools
+- Revenue milestones
+
+Provide final answer under:
+"Best Optimized Growth Plan"
+
+
+
+
+A student completed Python course.
+Now confused about next step.
+Should he:
+A) AI(Generative+Agentic)
+B) Learn Full Stack Development
+C) Learn DevOps
+You are a career mentor.
+
+A student has completed Python course.
+Now he wants to choose the next best career path.
+
+Use Tree-of-Thought reasoning method.
+
+Step 1:
+Generate 3 different career strategies:
+
+Strategy A: Go for AI(Generative+Agentic)
+Strategy B: Go for Full Stack Development
+Strategy C: Go for DevOps
+
+Step 2:
+For each strategy, evaluate:
+- Job demand
+- Learning difficulty
+- Time to get job
+- Salary potential
+- Future growth
+
+Step 3:
+Compare the three strategies and identify:
+- Which is easiest to learn?
+- Which gives fastest job opportunity?
+- Which has highest salary growth?
+
+Step 4:
+Select the best career path (or combination).
+
+Step 5:
+Expand the selected option into:
+- Learning roadmap
+- Tools to learn
+- Time required
+- Job roles possible
+
+Provide final answer under:
+"Best Career Path Plan"
+
+---------------------
+A boy wants to reach institute on time.
+But morning he has 3 options:
+A) Come by Bike
+B) Come by Bus
+C) Come by Metro
+Now he is confused.
+
+You are a logical travel advisor.
+
+A student wants to reach institute on time for Python class.
+He has 3 travel options.
+
+Use Tree-of-Thought reasoning method.
+
+Step 1:
+Generate 3 different travel strategies:
+
+Strategy A: Come by Bike
+Strategy B: Come by Bus
+Strategy C: Come by Metro
+
+Step 2:
+For each strategy, evaluate:
+- Travel time
+- Cost
+- Traffic risk
+- Comfort
+- Reliability
+
+Step 3:
+Compare all 3 strategies and identify:
+- Which is cheapest?
+- Which is fastest?
+- Which is most reliable?
+
+Step 4:
+Select the best travel option (or combination).
+
+Step 5:
+Explain why this option is best.
+
+Provide final answer under:
+"Best Travel Decision"
+
+
+
+
+
+A boy wants to propose a girl.
+But confused about when to propose.
+Options:
+A) Feb 14 (Valentine’s Day)
+B) Feb 15 (Discount Rose Day 😜)
+C) On her Birthday
+You are a logical love advisor.
+
+A boy is planning to propose a girl.
+But he is confused about the best day.
+
+Use Tree-of-Thought reasoning method.
+
+Step 1:
+Generate 3 different proposal strategies:
+
+Strategy A: Propose on Feb 14 (Valentine’s Day)
+Strategy B: Propose on Feb 15 (Next Day)
+Strategy C: Propose on her Birthday
+
+Step 2:
+For each strategy, evaluate:
+- Emotional impact
+- Cost (rose price is high on Feb 14)
+- Surprise factor
+- Crowd pressure
+- Success probability
+
+Step 3:
+Compare all 3 strategies and identify:
+- Which is most romantic?
+- Which is low cost?
+- Which has highest success chance?
+
+Step 4:
+Select the best proposal timing.
+
+Step 5:
+Explain why this option is best.
+
+Provide final answer under:
+"Best Proposal Strategy"
+
+
+
+
+
+
+Rahul has exam tomorrow.
+But tonight he has 3 options:
+A) Study seriously
+B) Watch IPL match
+C) Sleep early
+Now he is confused 
+You are a logical student advisor.
+
+Rahul has exam tomorrow.
+Tonight he has 3 options.
+
+Use Tree-of-Thought reasoning method.
+
+Step 1:
+Generate 3 different night strategies:
+
+Strategy A: Study seriously
+Strategy B: Watch IPL match
+Strategy C: Sleep early
+
+Step 2:
+For each strategy, evaluate:
+- Exam performance
+- Stress level
+- Next day energy
+- Risk of failure
+- Long-term benefit
+
+Step 3:
+Compare all 3 strategies and identify:
+- Which gives highest marks?
+- Which gives best energy?
+- Which has least risk?
+
+Step 4:
+Select the best night strategy.
+
+Step 5:
+Explain why this option is best.
+
+Provide final answer under:
+"Best Exam Night Plan"
+
+
+
+
+
+DURGASOFT wants to increase batch capacity.
+You have 3 options:
+A) Hire more faculty
+B) Create recorded video courses
+C) Use AI tools for doubt support
+Now what is best?
+
+You are a senior training institute growth strategist.
+
+DURGASOFT wants to increase batch capacity and scale revenue.
+
+Use Tree-of-Thought reasoning method.
+
+Step 1:
+Generate 3 different capacity expansion strategies:
+
+Strategy A: Hire more faculty
+Strategy B: Create recorded video courses
+Strategy C: Use AI tools for doubt support and automation
+
+Step 2:
+For each strategy, evaluate:
+- Batch scalability
+- Cost involved
+- Quality control
+- Dependency on people
+- Long-term sustainability
+
+Step 3:
+Compare all 3 strategies and identify:
+- Which allows fastest batch expansion?
+- Which has lowest long-term cost?
+- Which is most scalable?
+
+Step 4:
+Select the best strategy (or combination).
+
+Step 5:
+Expand into a practical action plan including:
+- Hiring or automation roadmap
+- Investment required
+- Timeline
+- Revenue impact
+
+Provide final answer under:
+"Best Capacity Expansion Plan"

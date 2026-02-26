@@ -1,0 +1,107 @@
+Tone Control:
+-------------
+Tone means:
+  style of speaking
+  mood of speaking
+  how the answer should "feel".
+  
+4 common tones we use:
+----------------------
+1. Friendly
+2. Professional
+3. funny
+4. strict
+
+1. Friendly:
+------------
+means
+  soft
+  simple
+  caring
+  like a helpful friend
+
+where we can use:
+  beginner
+  school students
+  people who fear technical topics
+
+
+2. Professional:
+---------------
+means:
+  office style
+  formal
+  clean
+  polite
+  no jokes
+usage:
+  emails
+  reports
+  client messages
+  linkedin posts
+
+
+3. Funny:
+---------
+means:
+  jokes
+  light style
+  fun examples
+  makes boring topic interesting
+usage:
+  reels
+  youtube shorts
+  marketing content
+  
+4. strict:
+-----------
+means:
+  direct
+  serious
+  no extra words
+  like strict teacher or coach
+ 
+usage:
+  interview preparation
+  quick revision
+  strong discipline style learning
+
+
+
+if tone = friendly
+   answer becomes soft and simple
+if tone = profesional
+   answer becomes formal and office style
+if tone = funny
+  answer includes jokes and fun examples
+if tone = strict
+    answer becomes direct and serious
+    
+
+friendly:
+
+Explain prompt engineering in friendly way for a beginner
+use simple english
+give one daily life example
+
+
+Explain prompt engineering in professional way 
+write like an office trainer
+use clean bullet points
+
+
+Explain prompt engineering in funny way 
+use one chai shop example
+make it entertaining.
+
+
+
+Explain prompt engineering strictly for interview
+No jokes
+Answer in 5 bullet points only
+
+
+
+
+Q. How to control tone in AI output?
+By clearly mentioning tone in the prompt like friendly or professional and also adding constraints like no jokes or formal language.

@@ -1,0 +1,24 @@
+1. What is prompt?
+2. what is good Prompt and bad Prompt?
+3. How do you write good prompt?
+4. How to control tone in AI output?
+5. How do you avoid long AI Answers?
+6. Why structure output is important in AI prompt?
+7. Why only output control is important?
+8. What is reusable prompt?
+9. What is zero-shot prompting?
+10. What is one-shot prompting?
+11. What is Few-shot prompting?
+12. what is difference between Few short and fine tunning?
+13. What is the difference between Role and Persona?
+14. what is reasoning prompt?
+15. what is COT prompt?
+16. what is the difference bet Manual COT and Automatic COT?
+17. what is refelection prompt?
+18. what is self consistency prompt?
+19. what is Tree of Thoughts(ToT) prompting?
+20. what is the difference between self consistency prompt and Tree of Thoughts(ToT) prompting?
+21. what is Chain of Hindsight(CoH) Prompting?
+22. what is Graph of thought prompting?
+23. what is Reliability Engineering?
+24. 

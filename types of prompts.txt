@@ -1,0 +1,526 @@
+Zero-shot, One-shot and few shot prompts:
+-----------------------------------------
+
+Zero-shot prompting:
+--------------------
+Direct Asking
+No examples
+
+This is the most basic and most used prompting style.
+
+eg: Explain Python
+
+When you use zero-shot:
+
+AI looks at your words
+AI uses past training data
+AI predicts best possible answer.
+
+When zero-shot prompt is enough:
+-------------------------------
+1. You want quick help
+2. You are exploring topic
+3. Format does not matter
+
+zero-shot = speed + simplicity
+
+
+Limitations of zero-shot prompting:
+-----------------------------------
+1. output variation
+2. No style control
+3. Not reusable
+
+
+Note:
+Zero-shot is good for learning not good for production.
+
+eg:
+Explain Java
+What is OOPS?
+
+
+Q. What is zero-shot prompting?
+   Zero-shot prompting means asking AI directly without giving any example.
+   Output may vary because AI guesses style.
+   
+   
+   
+One-shot prompting:
+-------------------
+You give one example
+Then ask AI to do same task
+AI follows same pattern and style
+
+One example = direction to AI
+
+Note:
+From provided example AI understands expected format,tone and structure.
+
+
+eg:
+
+
+Example
+Q. What is Java?
+Ans: Java is Highlevel object oriented programming language.
+
+Now explain python in same way.
+
+
+
+
+Example
+Q. What is Java?
+1. Java is Highlevel object oriented programming language.
+2. Java is platform independent
+3. Java can used to develop stand alone, web and enterprise applications
+
+Now explain python in same way.
+
+
+
+Example
+Q1. What is big speciality of Java?
+A) Platform dependent
+B) Platform independent
+C) Procedure oriented
+D) functional oriented
+
+Ans: B
+Explanation: Java Follows Write once Run anywhere.
+
+Now in the same style please generate 5 questions on zero-shot,one-shot and few-shot prompts
+
+
+
+Example – MCQs on Zero-Shot, One-Shot, Few-Shot Prompts
+
+Q1. What is Zero-Shot Prompt?
+A) Prompt with many examples
+B) Prompt with one example
+C) Prompt with no example
+D) Prompt with code only
+
+Ans: C
+Explanation: In Zero-Shot, AI is asked to do a task without giving any example.
+
+Q2. What is One-Shot Prompt?
+A) Prompt without instructions
+B) Prompt with one example
+C) Prompt with many examples
+D) Prompt with system role only
+
+Ans: B
+Explanation: In One-Shot, one example is given to guide the AI.
+
+Q3. What is Few-Shot Prompt?
+A) Prompt with zero examples
+B) Prompt with one example
+C) Prompt with 2–5 examples
+D) Prompt without task
+
+Ans: C
+Explanation: Few-Shot uses multiple examples so AI understands the pattern clearly.
+
+Q4. Which prompt type is best for simple and clear tasks?
+A) Few-Shot
+B) One-Shot
+C) Zero-Shot
+D) Multi-Shot
+
+Ans: C
+Explanation: Zero-Shot works well when the task is simple and direct.
+
+Q5. Which prompt type gives best accuracy for complex tasks?
+A) Zero-Shot
+B) One-Shot
+C) Few-Shot
+D) Random Prompt
+
+Ans: C
+Explanation: Few-Shot gives better accuracy because more examples reduce confusion.
+
+
+
+
+Example:
+  "Computer is like a helper boy in shop - ask once, it remembers and brings"
+In the same way, explain about Artificial intelligence
+
+
+
+Example:
+   Internet is like gossip aunties network - news spreads fast.
+   
+In the same way explain about prompt engineering.
+
+
+
+
+When to use One-shot prompt:
+----------------------------
+You want same pattern again and again
+eg:
+  notes
+  quizzes
+  emails
+  captions
+where ever consistency is required, one-shot is best
+  
+Q. What is one-shot prompting?
+One-shot prompting means giving one example so AI follows the same style and structure.
+It gives consistent output.
+
+
+Zero-shot ===>Asking AI without any example
+One-shot ===>Guiding AI with one example
+Few-Shot ===>AI unserstands deeply with our provided multiple examples.
+
+Few-Shot prompting:
+--------------------
+Multiple examples mostly 2 to 5
+context learning
+Better accuracy
+
+
+Few shot prompting means:
+  You give 2 to 5 examples
+  AI learns the pattern
+  AI applies the same logic to new input
+
+
+Why 2-5 examples work best:
+---------------------------
+Why not 1 example?
+  AI may just copy style.
+  Understanding is shallow.
+
+Why not too many?
+    propmt becomes long
+    confusion increases
+    Tokens increases
+    
+2-5 examples = sweet spot
+
+
+eg1: Customer support Reply:
+----------------------------
+
+Example 1:
+Customer: My order is delayed.
+Reply: Sorry for the delay. We are checking and will update you soon.
+
+
+Example 2:
+Customer: I received a damaged product.
+Reply: Sorry about the issue. Please share photos. We will replace it.
+
+Now reply to this:
+Customer: I want to cancel my order.
+
+
+AI answer:
+Reply: Sorry to hear that. Please share your order details. We will help you with the cancellation process.
+
+
+
+eg2: Product Description (E-commerce):
+--------------------------------------
+
+Example 1:
+Product: Watter Bottle
+Description: Leak-proof bottle, easy to carry, good for daily use.
+
+Example 2:
+Product: Laptop Bag
+Description: Strong bag with multiple pockets, suitable for office.
+
+Now write Decriptioin for
+Product: Wireless Mouse
+
+
+
+
+Product: Wireless Mouse
+Description: Smooth and fast mouse, easy to connect, comfortable to use for office and daily work.
+
+
+
+
+
+
+Example 1:
+Product: Watter Bottle
+Description: Leak-proof bottle, easy to carry, good for daily use.
+
+Example 2:
+Product: Laptop Bag
+Description: Strong bag with multiple pockets, suitable for office.
+
+Now write Decriptioin for
+Product: Eggs
+
+
+
+
+Product: Eggs
+Description: Fresh and healthy eggs, rich in protein, good for daily breakfast and cooking.
+
+
+Example 1:
+Product: Watter Bottle
+Description: Leak-proof bottle, easy to carry, good for daily use.
+
+Example 2:
+Product: Laptop Bag
+Description: Strong bag with multiple pockets, suitable for office.
+
+Now write Decriptioin for
+Product: Mobile
+
+
+
+Product: Mobile
+Description: Smart and easy-to-use mobile, fast performance, clear display, suitable for daily calls, browsing, and entertainment.
+
+
+
+eg3: Whatsapp message writing:
+-----------------------------
+Example 1:
+Message : I will join office late today due to traffic.
+
+Example 2:
+Message : Please find the report attached. Let me know if changes needed.
+
+Now write a short profesional WhatsApp mesasge for 
+Taking leave tomorrow due to fever.
+
+
+Message: I will be on leave tomorrow due to fever. I will respond to urgent matters once I am available.
+
+
+eg4: Few-Shot classifier:
+-------------------------
+Example 1:
+"I love this phone" --> Positive
+
+Example 2:
+"This service is terrible" --> Negative
+
+Example 3:
+"The food was Okay" --> Neutral
+
+Now classify:
+"The movie is amazing"
+
+
+
+
+Example 1:
+"I love this phone" --> Positive
+
+Example 2:
+"This service is terrible" --> Negative
+
+Example 3:
+"The food was Okay" --> Neutral
+
+Now classify:
+"The match was boring"
+
+
+Example 1:
+"I love this phone" --> Positive
+
+Example 2:
+"This service is terrible" --> Negative
+
+Example 3:
+"The food was Okay" --> Neutral
+
+Now classify:
+"The AI class is average"
+
+Few-Shot Prompts with Structured Output:
+---------------------------------------
+It is most commonly used in production. ie Production-Ready Prompting.
+
+
+
+eg1: Invoice Extractor:
+-----------------------
+Finance team uploads invoices.
+They need:
+ Invoice numeber
+ Date
+ Total Amount
+
+But provided invoices have different formats.
+
+
+Extract data in this format:
+
+Invoice Number:
+Date:
+Total Amount:
+
+Example 1:
+Input:
+
+Invoice No: INV-101
+Date:01-02-2025
+Total: Rs 15,000
+
+Ouput:
+Invoice Number: INV-101
+Date:01-02-2025
+Total Amount: Rs 15,000
+
+
+Example 2:
+Input:
+
+Bill ID: 2045
+Date:10 March 2025
+Grand Total: Rs 22,500
+
+Ouput:
+Invoice Number: 2045
+Date:10-03-2025
+Total Amount: Rs 22,500
+
+Now extract from this invoice:
+
+Input:
+Invoice #8899
+Dated: 5 April 2025
+Total Payable: Rs 40,000
+
+
+
+
+Output:
+Invoice Number: 8899
+Date: 05-04-2025
+Total Amount: Rs 40,000
+
+
+
+
+
+
+Extract data in this format:
+
+Invoice Number:
+Date:
+Total Amount:
+
+Example 1:
+Input:
+
+Invoice No: INV-101
+Date:01-02-2025
+Total: Rs 15,000
+
+Ouput:
+Invoice Number: INV-101
+Date:2025-02-01
+Total Amount: Rs 15,000
+
+
+Example 2:
+Input:
+
+Bill ID: 2045
+Date:10 March 2025
+Grand Total: Rs 22,500
+
+Ouput:
+Invoice Number: 2045
+Date:2025-03-10
+Total Amount: Rs 22,500
+
+Now extract from this invoice:
+
+Input:
+Invoice #8899
+Dated: 5 April 2025
+Total Payable: $ 40,000
+
+
+Why Industry uses this?
+------------------------
+Automated accounting
+Consistent extraction
+No extra text
+Ready for ERP systems
+
+
+Few-Shot with structured output:
+-------------------------------
+Report Generator:
+-----------------
+Company needs weekly sales report in fixed format.
+
+
+Prompt:
+
+You are a business report generator
+
+Use this format:
+Title:
+Summary:
+Key Points:
+Conclusion:
+
+Example 1:
+Input:
+Sales increased by 20%. Marketing campaign performed well.
+
+Output:
+Title: Weekly Sales Report
+Summary: Sales increased significantly
+Key Points:
+  -20% growth
+  -Marketing campaign success
+Conclusion: Positive growth trend.
+
+
+Example 2:
+Input:
+Customer complaints reduced by 30%
+
+Output:
+Title: Weekly Performance Report
+Summary: Customer satisfaction improved
+Key Points:
+  -30% complaint reduction  
+Conclusion: Service quality improved.
+
+
+Now generate report for this data:
+
+Input:
+Revenue increased by 15%. New clients added 50.
+
+
+
+Title: Business Growth Report
+
+Summary: Revenue and customer base have grown positively
+
+Key Points:
+
+Revenue increased by 15%
+
+50 new clients added
+
+Conclusion: Business is growing steadily with higher income and more customers.
+
+Why Industry uses this:
+-----------------------
+Board-ready format
+Clean structured output
+predictable layout.

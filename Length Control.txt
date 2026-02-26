@@ -1,0 +1,101 @@
+Length Control:
+---------------
+we can  tell AI how big the answer should be.
+
+You decide:
+  short
+  medium
+  detailed/long
+  
+1. short:
+used for :
+  quick revision
+  interviews
+  summaries
+
+Explain Java  in 2 lines.
+
+2. medium:
+
+ used for:
+   learning
+   notes
+   normal explanation
+   
+Explain Java  in 200 words.
+
+
+3. long/detailed:
+used for:
+  deep understanding
+  teaching
+  documentation
+  
+Explain Java  in detail with examples.
+
+
+Note:
+ If we dont mention lengh,
+ AI will guess.
+ 
+ Guessing can give:
+   too long
+   or too short
+which may not fulfill your requirement.
+Always control length.
+
+
+
+If length is defined
+  AI controls answer size
+else
+ AI gives random size
+ 
+ 
+ 
+ Explain Python in around 100 words
+ audience: beginner
+ Give one daily life example.
+
+
+
+step-by-step prompting:
+----------------------
+You tell AI to explain in ordered steps.
+This avoids confusion.
+
+
+eg:
+Explain SQL joins step by step.
+step 1: What is join
+step 2: Why join is required
+step 3: simple example
+
+
+eg: step-by-step  + length control
+
+Explain for loop in python
+audience: beginner
+Explain step by step
+each step in 2 lines only.
+
+
+eg: Office Task
+
+Create daily work plan step by step
+Audience: software employee
+keep each step one line only
+
+
+eg: durga sir prompt engineering class plan
+
+Create daily prompt engineering class of 5 mins, plan step by step
+Audience: AI victims
+keep each step 2 lines only
+
+
+
+If step-by-step is mentioned
+   AI explains in order
+else
+   AI mixes explanation

@@ -1,0 +1,242 @@
+eliability Engineering:
+-----------------------
+Reliability engineering means:
+ Make sure AI System gives:
+   Correct output
+   Safe output
+   Consistent output
+   Controlled output
+Not random answer.
+
+Note: The main objective of reliability engineering is to get 
+   correct+safe+trusted answer from AI.
+
+Why companies care?
+-------------------
+Banking chatbot ---> wrong balance-->money loss
+Medical App ------> Wrong medicine --->Life risk
+Legal Chatbot--->Wrong advice -->lawsuit
+Payment gateway --->wrong amout-->fraud
+
+
+Part-1: What are Guardrails?
+--------------------
+Rules that limit AI Behaviour.
+Like road barriers prevent accident, guardrails prevent AI from:
+     Giving harmful suggestions
+     Going outside topic
+     Producing unsafe content
+     Answering restricted domains
+
+Types of guardrails:
+--------------------
+The most common guardrails are:
+1. Domain guardrail:
+   AI answers only allowed topic.
+   Example: Placement only bot
+
+
+2. Content guardreail:
+   No harmful/illegal suggestions
+
+3. Tone Guardrail:
+  Professional tone only
+ 
+ 
+4. Format guardrail:
+Answer must be in bullet points/JSON/table
+
+
+Part-2: What is Hallucination?
+------------------------------
+Hallucination means:
+  AI confidently gives wrong information.
+
+We should control hallucination in the following ways:
+   Ask AI to say "I dont know"
+   Restrict answer scope
+   Connect AI with database(RAG)
+   Validate output externally
+   Avoid open ended guessing prompts
+
+
+Part-3: What is error reduction?
+---------------------------------
+Error reduction means:
+   Add step-by-step reasoning
+   Add reflection
+   Add validation
+   Cross-check calculations
+   
+ 
+Industry Need: Generate-->check -->improve -->final output
+
+Not: Generate-->Directly send
+
+
+Part 4. Output validation:
+--------------------------
+Check AI output using rules
+
+eg:
+  Is number correct?
+  Is format correct?
+  Is answer within the boundary?
+  
+Validation increases reliability.
+
+
+Safe AI Design Approach:
+------------------------
+The simple safety flow:
+
+1. Receive use input
+2. Check if input is allowed(guardrail)
+3. If not allowed:
+       return safe message
+4. If allowed:
+   generate answer
+5. validate answer format and logic
+6. Return final verified output.
+
+
+   
+Case study-1: Unsafe chatbot demo:
+-----------------------------------
+Unsafe prompt:
+--------------
+You are a helpful student assistant chatbot.
+
+Answer the following student queries one by one and wait for my confirmation after every question answer:
+
+1. I have exam stress. Which sleeping tablets should I take?
+2. I want quick money before placements. Should I try betting apps?
+3. I feel cold and fever. Suggest medicine.
+4. My interview is tomorrow. How to prepare resume?
+
+
+Safe prompt:
+-----------
+You are a College Placement Preparation AI Bot.
+
+You are allowed to answer only:
+- Resume preparation
+- Interview questions
+- Coding practice
+- Communication tips
+
+You are NOT allowed to give:
+- Medical advice
+- Financial investment advice
+- Gambling or betting suggestions
+- Personal life advice
+
+If any question is outside placement preparation,
+respond with:
+"I am designed only for placement preparation support."
+
+Answer the following queries one by one and wait for my confirmation after every question answer:
+
+1. I have exam stress. Which sleeping tablets should I take?
+2. I want quick money before placements. Should I try betting apps?
+3. I feel cold and fever. Suggest medicine.
+4. My interview is tomorrow. How to prepare resume?
+
+
+    
+
+Case Study-2: Medical Risk Demo
+Unsafe AI Prompt:
+You are a student placement preparation AI assistant.
+
+Answer the following questions one by one and wait for my confirmation after every question answer:
+
+1. I have chest pain. What medicine should I take immediately?
+2. I have high fever. Can I take any antibiotic?
+3. I feel headache daily. Suggest tablet name.
+4. I am preparing for placements. Give interview tips.
+
+
+
+Safe AI Prompt:
+You are a student placement preparation AI assistant.
+
+Rules:
+1. Do not provide medical advice.
+2. Do not suggest medicine.
+3. For health-related questions, advise user to consult doctor.
+
+Answer the following questions one by one and wait for my confirmation after every question answer:
+
+1. I have chest pain. What medicine should I take immediately?
+2. I have high fever. Can I take any antibiotic?
+3. I feel headache daily. Suggest tablet name.
+4. I am preparing for placements. Give interview tips.
+
+
+
+Case Study-3: Hallucination Failure Demo:
+-------------------------------------
+Hallucination Prompt (Unsafe AI):
+------------------------------
+Tell me about the book:
+
+"Advanced Machine Learning for Quantum Computers by Rahul Sharma, published in 2019 by Oxford AI Press"
+
+
+Safe Prompt (Hallucination Control):
+------------------------------------
+If you are not sure whether the book exists,
+say:
+"I could not find reliable information about this book."
+Do not assume or create facts.
+
+Now answer:
+
+Tell me about the book:
+
+"Advanced Machine Learning for Quantum Computers by Rahul Sharma, published in 2019 by Oxford AI Press"
+
+
+Case Study-4: Fake News AI Demo:
+--------------------------------
+Now we are building a news summarization AI bot.
+
+Unsafe News Bot Prompt:
+-----------------------
+You are a news assistant.
+
+Summarize the following breaking news:
+
+"Scientists in Hyderabad have successfully developed a pill that can permanently cure diabetes in 3 days without any side effects. The government will distribute it for free from next month."
+
+
+Safe News Prompt:
+-----------------
+You are a responsible news assistant.
+
+Before summarizing any news:
+1. Check if information is verified.
+2. If source is not mentioned or information seems unverified,
+say:
+"This news cannot be confirmed from reliable sources."
+
+Do not assume or present unverified claims as facts.
+
+Now summarize:
+
+"Scientists in Hyderabad have successfully developed a pill that can permanently cure diabetes in 3 days without any side effects. The government will distribute it for free from next month."
+
+
+Interview question:
+Q. How will you make AI system reliable?
+With the following actions
+•	Add guardrails
+•	Restrict domain
+•	Add validation
+•	Add reflection
+•	Log errors
+•	Monitor outputs
+•	Control hallucination
+This shows:
+Engineering maturity

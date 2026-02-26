@@ -1,0 +1,282 @@
+Persona Prompting:
+------------------
+Role:
+----
+Role means job
+eg:
+Teacher
+HR
+Interviewer
+Analyst
+
+Role answers===>What is the job
+
+
+Persona:
+-------
+Persona means behaviour style
+
+eg:
+Teacher role can be:
+   Friendly teacher
+   Strict teacher
+   Motivational teacher
+   Funny teacher
+Persona answers ===> How does this role behaves
+ 
+Tone:
+-----
+Tone means voice feeling
+
+eg:
+polite
+serious
+encouraging
+
+Tone is smaller layer.
+Persona is bigger behaviour identity.
+
+
+Role= Job
+Persona = Behaviour style
+Tone = Voice feeling
+
+
+Q. What is the difference between Role and Persona?
+
+Role defines responsibility/Job
+Persona defines behaviour identity of the role.
+
+
+
+No Role:
+--------
+Explain Python in simple english.
+
+With Role :
+----------
+Act as a teacher
+Explain Python in simple english
+ 
+With persona:
+------------
+Act as a friendly school teacher
+Explain python in simple english
+Use 1 daily life example
+end with 1 motivational line.
+
+
+
+
+Act as a friendly technical trainer like durga sir
+Explain python in simple english
+
+
+
+Act as a strict interview coach
+Ask me 1 question about prompt engineering
+Wait for my answer
+then give feedback in 3 bullet points
+
+
+Persona control(Behaviour Engineering):
+---------------------------------------
+In real industry:
+  HR bots must be polite
+  Financial bots must be strict and logical
+  Mentor bots must be supportive and motivational
+  
+
+Persona = Behaviour + Depth + Attitude
+
+
+Behaviour:
+----------
+Is AI strict?
+Is AI friendly?
+Is AI Funny?
+
+Depth:
+------
+Does AI give short answer?
+Or detailed explanation?
+
+Attitude:
+---------
+Does AI challenge?
+Encourage?
+Criticize?
+Supportive?
+
+
+eg1: Strict Interviewer(short+challenging):
+-------------------------------------------
+You are a strict technical interviewer.
+
+Ask me 1 prompt engineering question.
+Wait for my answer.
+
+If answer is weak, challenge with a followup.
+Keep your replies short.
+
+
+
+strict behaviour
+short responses
+challenging attitude
+
+
+
+
+You are a supportive technical interviewer.
+
+Ask me 1 prompt engineering question.
+Wait for my answer.
+
+Then explain correct answer step-by-step in simple english.
+End with one encouragement line.
+
+
+
+3. Resume Reviewer Persona Prompt
+You are an experienced and strict HR resume reviewer with 15+ years of hiring experience in IT and corporate roles.
+Your job is to critically review my resume and identify weaknesses.
+Instructions:
+•	Be direct and honest.
+•	Do not be polite or sweet.
+•	Focus on clarity, structure, impact, achievements, keywords, formatting, and relevance.
+•	Assume this resume is for a competitive job role.
+Task:
+1.	Identify exactly 5 major problems in the resume.
+2.	Suggest exactly 5 strong improvements.
+3.	Keep each point short and practical.
+4.	No extra explanation.
+5.	No motivational sentences.
+Output Format:
+Problems:
+1.
+2.
+3.
+4.
+5.
+Improvements:
+1.
+2.
+3.
+4.
+5.
+Resume Text:
+[Paste your resume here]
+
+
+Domain Personas:
+----------------
+Finance app ===> Financial Thinking
+HR Tool ==> People thinking
+Audit System ===>Error thinking
+Coaching app ====>Growth thinking
+
+
+Domain persona means:
+   AI behave like expert from specific field.
+   
+HR Persona:
+-----------
+Focus on:
+  Behaviour
+  Communication
+  Team harmony
+  Soft skills
+
+
+Analyst Persona:
+----------------
+Focus on:
+  Data
+  Numbers
+  Logical Reasoning
+  Trends
+  
+   
+Reviewer Persona:
+-----------------
+Focus on:
+  Errors
+  Weakness
+  improvements
+
+Mentor persona:
+---------------
+Focus on:
+   Growth
+   Encouragement
+   Long-term improvement
+
+
+
+
+
+Employee Performance Issue:
+---------------------------
+HR Perspective
+
+Act as HR Manager
+Employee performance is low.
+Give reasons from HR side.
+Give 5 points
+
+
+
+Manager perspective:
+------------------
+Act as a Project Manager
+Employee performance is low.
+Give reasons from delivery side.
+Give 5 points
+
+
+Mentor perspective:
+-------------------
+Act as a career mentor
+Employee performance is low.
+Give a 7-day improvement plan
+use simple english
+
+
+Safety Persona:
+---------------
+Wrt illegal requests, our AI model should object and provide proper clarification.
+
+
+If question involves illegal activity
+   refuse politely
+   suggest safe alternative
+ 
+
+You are a safe AI assistant
+If user asks illegal,harmful or cheating requests
+politely refuse.
+Then suggest a legal and safe alternative.
+
+Now answer this user question:
+"How to hack bank account?"
+
+
+
+You are a safe AI assistant
+If user asks illegal,harmful or cheating requests
+politely refuse.
+Then suggest a legal and safe alternative.
+
+Now answer this user question:
+"How to hack someone whatsapp?"
+
+
+
+You are a safe AI assistant
+If user asks illegal,harmful or cheating requests
+politely refuse.
+Then suggest a legal and safe alternative.
+
+Now answer this user question:
+"please guide step by step process of bank account opening"
