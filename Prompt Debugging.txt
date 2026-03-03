@@ -1,0 +1,583 @@
+Prompt Debugging:
+-----------------
+It means finding mistakes in a prompt and improving it step-by-step so that AI gives better output.
+
+Section-1: Why prompts fail:
+----------------------------
+
+❌ 1. Vague Prompts
+
+Vague means not specific.
+
+Example:
+“Write about success.”
+
+Success for whom?
+Student? Businessman? Athlete?
+
+Better version:
+“Write 200 words about success mindset for college students.”
+
+See the difference.
+______________
+❌ 2. Missing Context
+
+Context means background details.
+
+Example:
+“Fix this code.”
+Which language?
+What error?
+
+Better version:
+“Fix this Python code. It gives TypeError when input is string.”
+
+Now AI understands.
+______________
+❌ 3. No Role Clarity
+
+Role means who AI should act as.
+
+Example:
+“Give advice.”
+
+Advice as who?
+Doctor? Career mentor? HR?
+
+Better version:
+“Act as an experienced HR interviewer and give resume improvement tips.”
+Clear role gives focused answer.
+______________
+
+❌ 4. No Output Format
+
+Example:
+“Give interview questions.”
+
+Paragraph?
+Bullet points?
+Table?
+
+Better version:
+“Give 10 HR interview questions in bullet points.”
+Now output is structured.
+______________
+
+❌ 5. Overloaded Instructions
+Too many instructions in one line.
+
+Example:
+“Explain AI, give history, compare with ML, provide code, and suggest projects.”
+
+Too much.
+AI may miss something.
+Break into steps.
+______________
+
+❌ 6. Ambiguous Wording
+Ambiguous means double meaning.
+Example:
+“Make it better.”
+Better in what way?
+Shorter? Professional? Funny?
+Always specify.
+______________
+
+❌ 7. Hidden Assumptions
+You assume AI knows something.
+Example:
+“Continue this.”
+Continue what?
+Where is previous data?
+Always provide required information.
+
+Section-2: Prompt Refactoring(Structure Improvement):
+----------------------------------------------------
+Rewrite your prompt in a clean structure.
+
+✅ Why it is needed
+Because AI cannot guess your intention perfectly.
+It follows your instruction.
+If instruction is mixed, output will be mixed.
+
+✅ How it works (The Simple Formula)
+
+We will use 6 steps:
+1.	Break long prompt into blocks
+2.	Add Role
+3.	Add Context
+4.	Add Constraints
+5.	Add Output format
+6.	Remove noise
+Now we will learn each one.
+______________
+
+Step 1: Break into Blocks
+Blocks means separate sections.
+Like:
+•	Task
+•	Details
+•	Output
+______________
+Step 2: Add Role
+Role means: who AI should act as.
+
+Example:
+“Act as HR interviewer”
+“Act as customer support agent”
+“Act as Python tutor”
+______________
+Step 3: Add Context
+
+Context means background details.
+Example:
+•	Student is fresher
+•	Company is product-based
+•	Customer is angry
+•	Topic is Python loops
+______________
+
+Step 4: Add Constraints
+Constraints means limits.
+Example:
+•	Write in simple English
+•	Max 100 words
+•	Use bullet points
+•	No technical terms
+•	Give 3 examples only
+______________
+Step 5: Add Output Format
+Format means how you want answer.
+Example:
+•	Table
+•	Bullet points
+•	Steps
+•	JSON
+•	Code with explanation
+______________
+
+Step 6: Remove Noise
+Noise means unwanted lines.
+Example:
+•	“Do it fast fast”
+•	“You are the best AI”
+•	Repeated sentences
+•	Mixed instructions
+Remove all these.
+
+
+Example 1: Messy Prompt
+Tell me about python and also give programs and also interview questions and make it simple and also give roadmap and also give projects.
+
+
+Problem:
+  Too many tasks in one line
+  No structure
+  No output format
+  Too much noice - and also
+
+Refactored prompt:
+------------------
+Act as a Experienced Python trainer.
+Task: Explain Python basics in simple english
+Context: Audience is college students and freshers
+Constriants: 
+    Use short sentences. 
+    Avoid complex words
+Output Format:
+   1. 5 key points
+   2. 1 simple example program
+   3. 5 interview questions
+   4. 2 mini project ideas
+   
+
+✅ Example 2: Paragraph Prompt to Structured Prompt
+
+Before:
+“I want you to act like you are interviewing me and ask questions and also give feedback and also tell improvements and also prepare me for job.”
+
+
+Now we refactor.
+
+
+After:
+Act as an HR interviewer.
+Task: Take my mock HR interview.
+Context: I am a fresher, B.Tech CSE.
+Constraints: Ask 1 question at a time. Wait for my answer. Give feedback in 3 points.
+Output Format:
+•	Question
+•	My Answer Check
+•	Improvement Tips
+
+
+Section-3: Prompt testing checklist(Quality control):
+-----------------------------------------------------
+It is a list of questions.
+We can ask ourselves before using the prompt.
+Like a safety checklist.
+
+
+✔ 1. Is Role Clear?
+--------------------
+Did you tell AI
+who it should act as?
+
+Example:
+“Give advice.”
+Advice as who?
+
+Better:
+“Act as career counselor.”
+
+Always check role clarity.
+______________
+✔ 2. Is Task Specific?
+Task must be clear.
+
+Bad:
+“Explain Python.”
+
+Better:
+“Explain Python loops with one simple example.”
+Specific means clear and limited.
+______________
+✔ 3. Is Output Format Defined?
+Do you want bullet points?
+Table?
+Paragraph?
+JSON?
+If format is missing,
+output may be random.
+______________
+✔ 4. Any Ambiguity?
+Ambiguity means
+double meaning.
+Example:
+“Make it better.”
+Better in what way?
+Always remove vague words.
+______________
+✔ 5. Any Missing Data?
+Did you forget details?
+Example:
+“Fix this code.”
+Which code?
+Always provide required data.
+______________
+✔ 6. Can AI Misunderstand?
+Imagine you are AI.
+Will you get confused?
+If yes,
+rewrite prompt.
+______________
+✔ 7. Is It Testable?
+Can you verify output?
+Example:
+“Write something nice.”
+Hard to test.
+Better:
+“Write 5 bullet points on time management.”
+Now testable.
+
+
+
+eg1:
+prompt : 
+  Write about success
+Checklist?
+  Role -->X
+  Specific -->X
+  Format --->X
+
+Improved :
+--------
+Act as motivational speaker.
+Write 5 bullet points about success mindset for college students.
+
+
+eg2:
+prompt: Fix this code
+
+Missing data
+Ambiguity
+Not testable
+
+Improved:
+Fix this python code. It throws TypeError when input is string.
+Provide corrected code and explanation.
+[code]
+
+
+Section-4: Prompt improvement loop:
+-----------------------------------
+It is a repeated method.
+We do prompt again and again, but each time we improve it.
+
+How it works?(The 4-step loop)
+------------------------------
+1. Ask: Send prompt to AI
+2. Check: see output carefully
+3. Refine: Modify prompt to fix issue
+4. Retest: Ask again with improved prompt.
+
+Repeat until we get required output.
+
+Example: Create a WhatsApp course promo message
+______________
+✅ Iteration 1 (Ask)
+Prompt 1:
+“Write a WhatsApp message to promote my Python course.”
+
+
+Output Problem:
+AI may write too long.
+May not include key details.
+May look generic.
+
+So we go to Check step.
+______________
+✅ Iteration 2 (Refine)
+We add role + format.
+
+Prompt 2:
+“Act as a training institute marketing writer. Write a short WhatsApp promo message for Python course.”
+
+Output Problem:
+Still missing audience and structure.
+______________
+✅ Iteration 3 (Refine)
+We add context.
+
+Prompt 3:
+“Act as a training institute marketing writer. Write a WhatsApp promo message for Python course for beginners and freshers.”
+
+
+Output Problem:
+Still message may be random format.
+No clear lines.
+______________
+✅ Iteration 4 (Refine)
+We add constraints + output format.
+
+Prompt 4:
+“Act as a training institute marketing writer. Create a WhatsApp promo message for Python course for beginners and freshers.
+Constraints: 6 lines only. Simple English.
+Output format: Line 1 hook, Line 2 benefit, Line 3 topics, Line 4 timing, Line 5 fee, Line 6 call to action.”
+
+
+Output becomes much better.
+Now it is structured.
+But maybe still missing “urgency”.
+______________
+✅ Iteration 5 (Refine)
+Add urgency and trust.
+Prompt 5 (Final):
+“Act as a training institute marketing writer. Create a WhatsApp promo message for Python course for beginners and freshers.
+Constraints: 6 lines only. Simple English.
+Add: limited seats, start date, and mentor tone.
+Output format:
+1.	Hook
+2.	Benefit
+3.	Topics
+4.	Start date + timing
+5.	Fee + limited seats
+6.	Call to action with phone number placeholder.”
+Now output will be sharp, clear, and usable.
+✅ This is prompt improvement loop.
+
+
+Section-6: Fix 20 Failed Prompts:
+---------------------------------
+1. 
+Broken Prompt:  Make my resume.
+
+Improved:
+“Act as an HR recruiter. Create a 1-page resume for a fresher B.Tech CSE student applying for Python developer role. Use bullet points. Include skills, projects, education, and summary.”
+
+
+2) Broken Prompt
+“Write career objective.”
+❌ Wrong:
+For whom? Which role?
+
+
+✅ Improved Prompt
+“Write 2 career objective options for a fresher applying for Data Analyst role. Simple English. 2 lines each.”
+______________
+
+
+3) Broken Prompt
+“Improve my LinkedIn.”
+❌ Wrong:
+No profile info. No structure.
+
+
+
+✅ Improved Prompt
+“Act as LinkedIn profile expert. Improve my LinkedIn headline and About section. I am a fresher learning Python and AI. Output: 1 headline + 150-word About section.”
+
+
+4) Broken Prompt
+“Write code.”
+❌ Wrong:
+Language? Problem? Input/output?
+
+
+✅ Improved Prompt
+“Write Python code to find factorial of a number using loop. Take input from user. Print result. Explain code in 5 simple lines.”
+
+
+5)Broken: Fix this error.
+
+✅ Improved Prompt
+“Fix the Python error in this code. Explain what mistake happened and provide corrected code. Here is the code: [paste code].”
+
+
+6) Broken Prompt
+“Optimize this program.”
+❌ Wrong:
+No goal. No constraints.
+
+✅ Improved Prompt
+“Optimize this Python code for readability. Keep same output. Add comments. Do not change logic. Here is the code: [paste code].”
+______________
+✅ Domain 3: Marketing Copy (3 prompts)
+7) Broken Prompt
+“Write marketing post.”
+❌ Wrong:
+Which product? Audience? Platform?
+
+
+✅ Improved Prompt
+“Act as a digital marketer. Write an Instagram caption to promote a Python course for beginners. 6 lines. Include one emoji per line. End with CTA: ‘Message me to join’.”
+______________
+
+8) Broken Prompt
+“Make it attractive.”
+
+❌ Wrong:
+Attractive how? Funny? Professional?
+
+
+✅ Improved Prompt
+“Rewrite this course promo in a friendly and motivational tone. Keep it under 80 words. Use simple English. Add urgency: limited seats.”
+______________
+9) Broken Prompt
+“Give ad ideas.”
+❌ Wrong:
+Too broad.
+
+
+
+✅ Improved Prompt
+“Give 5 ad headline ideas for a ‘Prompt Engineering Bootcamp’. Audience: freshers. Style: simple and punchy. Max 8 words each.”
+______________
+✅ Domain 4: Chatbot (3 prompts)
+10) Broken Prompt
+“Create chatbot prompt.”
+❌ Wrong:
+Purpose? Rules? Tone? Boundaries?
+
+
+✅ Improved Prompt
+“Act as a customer support chatbot for an online course platform. 
+Goal: help users with course details, pricing, and refund policy. 
+Tone: polite and short. Ask one question at a time. 
+Output format: chatbot system prompt.”
+______________
+11) Broken Prompt
+“Handle angry customer.”
+❌ Wrong:
+No policy. No steps.
+
+
+
+✅ Improved Prompt
+“Act as support agent. Handle an angry customer who says ‘I want refund now’. Respond in 4 steps: 1) Empathy 2) Confirm issue 3) Offer solution 4) Next action. Keep it polite.”
+______________
+12) Broken Prompt
+“Answer all questions.”
+❌ Wrong:
+Too open. Can go off track.
+
+
+✅ Improved Prompt
+“Act as course support assistant. Answer only about courses, batches, fees, timings, and enrollment. If question is outside scope, say ‘I can help only with course info’.”
+______________
+✅ Domain 5: Data Extraction (3 prompts)
+13) Broken Prompt
+“Extract data from this.”
+❌ Wrong:
+What data? What format?
+
+
+✅ Improved Prompt
+“Extract Name, Email, Phone from the below text. Output as a table. If missing, write ‘NA’. Text: [paste].”
+______________
+14) Broken Prompt
+“Convert to JSON.”
+❌ Wrong:
+What keys?
+
+
+
+✅ Improved Prompt
+“Convert the below meeting notes into JSON with keys: date, attendees, action_items. Output only JSON. Notes: [paste].”
+______________
+15) Broken Prompt
+“Find important points.”
+❌ Wrong:
+How many? For whom?
+
+✅ Improved Prompt
+“From the below text, list top 5 key points for beginners. Use bullet points. Each point max 12 words. Text: [paste].”
+______________
+
+✅ Domain 6: Summarization (3 prompts)
+16) Broken Prompt
+“Summarize this.”
+❌ Wrong:
+Length? Style? Audience?
+
+
+
+✅ Improved Prompt
+“Summarize the below article in 7 simple bullet points for school students. Keep each point one line. Text: [paste].”
+______________
+17) Broken Prompt
+“Make it short.”
+❌ Wrong:
+Short कितना? 1 line? 50 words?
+
+
+✅ Improved Prompt
+“Rewrite the below paragraph in exactly 50 words. Keep meaning same. Simple English. Paragraph: [paste].”
+______________
+18) Broken Prompt
+“Explain simply.”
+❌ Wrong:
+What level? With example?
+
+✅ Improved Prompt
+“Explain this topic in simple Indian English for freshers. Use one chai-shop example. Keep under 120 words. Topic: [paste].”
+______________
+✅ Domain 7: Interview Preparation (2 prompts)
+19) Broken Prompt
+“Take my interview.”
+❌ Wrong:
+Role? Pattern? Feedback?
+
+
+
+✅ Improved Prompt
+“Act as HR interviewer. Ask me 1 question at a time. Wait for my answer. Give feedback in 3 points: good, missing, improvement. Continue for 3 rounds.”
+______________
+20) Broken Prompt
+“Give me questions.”
+❌ Wrong:
+Which topic? Which difficulty?
+
+
+✅ Improved Prompt
+“Give 10 Python interview questions for freshers on loops and functions. Include expected short answer for each. Format: table.”

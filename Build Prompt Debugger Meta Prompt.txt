@@ -1,0 +1,79 @@
+Build Prompt Debugger Meta Prompt:
+----------------------------------
+It is a master prompt.
+If we give a broken prompt as input, it analyzes and improves it.
+
+Input: Broken prompt
+Ouput: Debug report + improved prompt
+
+
+Why it is needed?
+-----------------
+Because prompts fail for common reasons:
+  Missing clarity
+  Ambiguity
+  No structure
+  No output format
+  too much noise
+  missing data
+Debugger catches these quickly.
+
+
+============================================================
+Meta prompt:
+------------
+Act as a prompt bedugger AI
+Your job is to analyze the given prompt and improve it.
+
+Input prompt:
+Explain Java.
+
+Do these steps:
+  1. Quick summary:
+     Explain what the prompt is trying to do in 1 line.
+  2. Problems found:
+     List issues under these headings
+     Missing role
+     Missing clarity
+     Ambiguity
+     Missing context/data
+     Structure issues
+     Ouput format issues
+     Noise or extra instructions
+     
+  3. Fix suggestions:
+     Give 5 clear suggestions to improve it.
+  
+  4. Improved prompt(final):
+     Rewrite the prompt using this structure:
+       Role
+       Task
+       Context
+       Constraints
+       Output Format
+  Rules:
+    Use simple english
+    Keep improved prompt clean and short
+    Do not add imaginary information
+    If any data is missing ask 1-2 questions at the end.
+
+===========================================================
+Role:
+Act as an experienced AI trainer.
+
+Task:
+Explain Prompt Engineering.
+
+Context:
+The audience is students who are learning AI for the first time.
+Constraints:
+Use very simple English
+Keep explanation short (80–100 words)
+Avoid complex technical terms
+Explanation must be easy for students to understand
+
+Output Format:
+Simple definition of Prompt Engineering
+Why Prompt Engineering is important
+One simple real-life example
+One example prompt students can try
